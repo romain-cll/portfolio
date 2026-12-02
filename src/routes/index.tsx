@@ -16,9 +16,9 @@ import { seo } from '../seo'
 export const Route = createFileRoute('/')({
   head: () =>
     seo({
-      title: 'Romain Caillé — Full-stack engineer',
+      title: 'Romain Caillé — AI-native full-stack engineer',
       description:
-        'Full-stack engineer who ships fast. I build products end to end with rstack, the agent loop I designed and open-sourced, and get them in front of paying users.',
+        'AI-native full-stack engineer who ships fast. I build products end to end with rstack, the agent loop I designed and open-sourced, and get them in front of paying users.',
       path: '/',
     }),
   component: Home,
@@ -26,7 +26,10 @@ export const Route = createFileRoute('/')({
 
 const information: Array<Detail> = [
   { label: 'Based in', value: 'Nantes, France' },
-  { label: 'Availability', value: <StatusDot>Now</StatusDot> },
+  {
+    label: 'Availability',
+    value: <StatusDot>Open to opportunities</StatusDot>,
+  },
   {
     label: 'Education',
     // Non-breaking space keeps "@ EPSI" together when the line wraps
@@ -89,7 +92,7 @@ const contact: Array<Detail> = [
     label: 'GitHub',
     value: (
       <TextLink href="https://github.com/romain-cll" iconRight="↗">
-        romain-cll
+        github.com/romain-cll
       </TextLink>
     ),
   },
@@ -100,7 +103,7 @@ const contact: Array<Detail> = [
         href="https://www.linkedin.com/in/romain-caill%C3%A9/"
         iconRight="↗"
       >
-        romain-caillé
+        linkedin.com/in/romain-caillé
       </TextLink>
     ),
   },
@@ -124,11 +127,16 @@ function Home() {
       <Section title="About">
         <div className="flex flex-col gap-(--gap-paragraph)">
           <p>
-            Full-stack engineer who ships fast. I build products end to end with{' '}
+            AI-native full-stack engineer who ships fast. I build products end
+            to end with{' '}
             <RouteLink to="/projects/rstack" variant="inline">
               rstack
-            </RouteLink>
-            , the agent loop I designed and open-sourced, and get them in front
+            </RouteLink>{' '}
+            (
+            <TextLink href="https://github.com/romain-cll/rstack" iconRight="↗">
+              github.com/romain-cll/rstack
+            </TextLink>
+            ), the agent loop I designed and open-sourced, and get them in front
             of paying users.
           </p>
           <p className="text-muted">

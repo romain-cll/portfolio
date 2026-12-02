@@ -119,6 +119,7 @@ const learned: Array<Item> = [
 
 const results: Array<Detail> = [
   website,
+  { label: 'In production', value: 'Since May 2025' },
   {
     label: 'Stores',
     value: (
