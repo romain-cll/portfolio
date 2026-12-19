@@ -36,7 +36,7 @@
         --divider: #e5e5e5;
         --edge: #a3a3a3;
 
-        --line-height: 1.45;
+        --line-height: 1.5;
         --size-body: 11.5px;
         --size-small: 10px; /* mono: dates, stacks, contact, headings */
       }
@@ -74,7 +74,7 @@
         box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
         display: flex;
         flex-direction: column;
-        gap: 11px;
+        gap: 16px;
       }
 
       @media print {
@@ -210,15 +210,15 @@
         color: var(--muted);
         text-transform: uppercase;
         letter-spacing: 0.12em;
-        padding-bottom: 5px;
-        margin-bottom: 6px;
+        padding-bottom: 6px;
+        margin-bottom: 8px;
         border-bottom: 1px solid var(--divider);
       }
 
       .entries {
         display: flex;
         flex-direction: column;
-        gap: 8px;
+        gap: 14px;
       }
 
       .row {
@@ -244,8 +244,8 @@
       .points {
         display: flex;
         flex-direction: column;
-        gap: 2px;
-        margin-top: 4px;
+        gap: 5px;
+        margin-top: 6px;
       }
 
       /* Bullets stay in the flow: a positioned li is printed after the rest
@@ -265,7 +265,7 @@
       }
 
       .stack {
-        margin-top: 4px;
+        margin-top: 6px;
         color: var(--muted);
       }
 
@@ -468,36 +468,6 @@
             </p>
           </article>
 
-          <article>
-            <div class="row">
-              <h3>
-                <span class="medium">Cockpit</span>
-                <span class="role"
-                  >· personal dev tool to supervise my AI agents, in
-                  progress</span
-                >
-              </h3>
-              <span class="mono links"
-                ><a href="https://github.com/romain-cll/harness-cockpit"
-                  >github.com/romain-cll/harness-cockpit</a
-                ></span
-              >
-            </div>
-            <ul class="points">
-              <li>
-                One interface to supervise all my coding agents (Claude Code,
-                Codex, OpenCode).
-              </li>
-              <li>
-                Each agent works in its own git worktree; sessions, worktrees
-                and histories are stored locally.
-              </li>
-            </ul>
-            <p class="stack mono">
-              node-pty · xterm.js · Electron · Bun · Turborepo · Playwright ·
-              React · TypeScript
-            </p>
-          </article>
         </div>
       </section>
 
