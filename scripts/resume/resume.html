@@ -36,7 +36,7 @@
         --divider: #e5e5e5;
         --edge: #a3a3a3;
 
-        --line-height: 1.45;
+        --line-height: 1.5;
         --size-body: 11.5px;
         --size-small: 10px; /* mono: dates, stacks, contact, headings */
       }
@@ -74,7 +74,7 @@
         box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
         display: flex;
         flex-direction: column;
-        gap: 11px;
+        gap: 16px;
       }
 
       @media print {
@@ -210,15 +210,15 @@
         color: var(--muted);
         text-transform: uppercase;
         letter-spacing: 0.12em;
-        padding-bottom: 5px;
-        margin-bottom: 6px;
+        padding-bottom: 6px;
+        margin-bottom: 8px;
         border-bottom: 1px solid var(--divider);
       }
 
       .entries {
         display: flex;
         flex-direction: column;
-        gap: 8px;
+        gap: 14px;
       }
 
       .row {
@@ -244,8 +244,8 @@
       .points {
         display: flex;
         flex-direction: column;
-        gap: 2px;
-        margin-top: 4px;
+        gap: 5px;
+        margin-top: 6px;
       }
 
       /* Bullets stay in the flow: a positioned li is printed after the rest
@@ -265,7 +265,7 @@
       }
 
       .stack {
-        margin-top: 4px;
+        margin-top: 6px;
         color: var(--muted);
       }
 
@@ -314,12 +314,8 @@
       </header>
 
       <p class="summary">
-        <span class="nowrap">Full-stack</span> TypeScript engineer, 4 years in
-        production at Enedis, Système U and on my own SaaS. I build AI-native:
-        my <span class="nowrap">open-source</span> agent workflow (rstack,
-        <a href="https://github.com/romain-cll/rstack"
-          >github.com/romain-cll/rstack</a
-        >) runs spec → failing tests → code → review.
+        <span class="nowrap">AI-native</span> full-stack engineer, 4 years in
+        production at Enedis, Système U and on my own SaaS Spotime.
       </p>
 
       <section>
@@ -328,21 +324,20 @@
           <article>
             <div class="row">
               <h3>
-                <span class="medium">Spotime</span>
-                <span class="role">· Founder, full-stack engineer</span>
+                <a class="medium" href="https://spotime.fr">Spotime.fr</a>
+                <span class="role">· Solo Founder</span>
               </h3>
               <span class="mono muted">May 2025 – Present</span>
             </div>
             <p class="muted">
-              Time-tracking SaaS for field crews, in production since May 2025 ·
-              <a href="https://spotime.fr">spotime.fr</a>
+              Time-tracking SaaS for field crews, in production since December 2025
             </p>
             <ul class="points">
               <li>
-                3-surface product: web back office (admin/scheduling), employee
-                mobile app and desktop app for on-site clock-in. Live on the App
-                Store, Google Play and Microsoft Store. Replaces paper
-                timesheets and month-end re-entry.
+                4-surface product: web back office (admin/scheduling), employee
+                mobile app, desktop app for on-site clock-in and the API behind
+                them. Live on the App Store, Google Play and Microsoft Store.
+                Replaces paper timesheets and month-end re-entry.
               </li>
               <li>
                 Ran customer discovery myself: 150+ cold calls showed weak
@@ -473,36 +468,6 @@
             </p>
           </article>
 
-          <article>
-            <div class="row">
-              <h3>
-                <span class="medium">Cockpit</span>
-                <span class="role"
-                  >· personal dev tool to supervise my AI agents, in
-                  progress</span
-                >
-              </h3>
-              <span class="mono links"
-                ><a href="https://github.com/romain-cll/harness-cockpit"
-                  >github.com/romain-cll/harness-cockpit</a
-                ></span
-              >
-            </div>
-            <ul class="points">
-              <li>
-                One interface to supervise all my coding agents (Claude Code,
-                Codex, OpenCode).
-              </li>
-              <li>
-                Each agent works in its own git worktree; sessions, worktrees
-                and histories are stored locally.
-              </li>
-            </ul>
-            <p class="stack mono">
-              node-pty · xterm.js · Electron · Bun · Turborepo · Playwright ·
-              React · TypeScript
-            </p>
-          </article>
         </div>
       </section>
 
